@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: stt-whisper
+Version: 0.1.0
+Summary: Realtime Whisper Speech to Text
+Requires-Python: >=3.10
+Requires-Dist: fastapi>=0.110.0
+Requires-Dist: uvicorn>=0.28.0
+Requires-Dist: websockets>=12.0
+Requires-Dist: transformers>=4.38.0
+Requires-Dist: torch>=2.2.0
+Requires-Dist: numpy>=1.24.0

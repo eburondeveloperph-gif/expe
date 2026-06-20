@@ -1,0 +1,6 @@
+pyproject.toml
+stt_whisper.egg-info/PKG-INFO
+stt_whisper.egg-info/SOURCES.txt
+stt_whisper.egg-info/dependency_links.txt
+stt_whisper.egg-info/requires.txt
+stt_whisper.egg-info/top_level.txt
